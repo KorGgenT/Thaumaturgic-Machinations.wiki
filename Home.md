@@ -5,8 +5,9 @@ Greetings! Please follow the the list below (currently under construction). If y
 Content of this wiki:
 
 1. Introduction Section:
-1. 1. [Introduction](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#introduction) - Under Construction -
+1. 1. [Introduction](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#introduction)
 1. 2. [Installation/Uninstalling the Mod & AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#setup-addons) - Under Construction -
+1. 3. [Known AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#addons) - Under Construction -
 
 1. Pre-Information
 1. 1. [The Research Tree](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
