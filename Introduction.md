@@ -1,4 +1,4 @@
-# **[Introduction](#introduction)**
+# **Introduction**
 Greating Thaumaturg,
 
 I see that you found the Wiki so I assume that you need some Help so please  
@@ -17,4 +17,4 @@ TM Discussions Board, thanks.**
 
 ***
 
-# [Installation/Uninstalling the Mod & AddOns](#setup-addons)
+# Installation/Uninstalling the Mod & AddOns
