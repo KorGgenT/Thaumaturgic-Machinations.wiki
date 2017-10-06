@@ -21,15 +21,15 @@ To install the mod you have to goto [Thaumaturgic-Machinations](https://mods.fac
 
 Images:
 
-https://puu.sh/xRFqw.png
+![](https://puu.sh/xRFqw.png)
 
-https://puu.sh/xRFr2.png
+![](https://puu.sh/xRFr2.png)
 
-https://puu.sh/xRFv2.png
+![](https://puu.sh/xRFv2.png)
 
 If you have many other mods installed you should also install the compatibality addon for TM like shown in the image below:
 
-https://puu.sh/xRFy5.png
+![](https://puu.sh/xRFy5.png)
 
 ***
 
