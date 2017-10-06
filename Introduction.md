@@ -17,9 +17,27 @@ TM Discussions Board, thanks.**
 
 # **Installation/Uninstalling the Mod**
 
+To install the mod you have to goto [Thaumaturgic-Machinations](https://mods.factorio.com/mods/KorGgenT/Thaumaturgic-Machinations) or you use your client: Mods -> Install Mods -> Search for "Thaumaturgic Machinations"
+
+Images:
+
+https://puu.sh/xRFqw.png
+
+https://puu.sh/xRFr2.png
+
+https://puu.sh/xRFv2.png
+
+If you have many other mods installed you should also install the compatibality addon for TM like shown in the image below:
+
+https://puu.sh/xRFy5.png
+
 ***
 
 # **Known AddOns**
+
+Currently known AddOns for TM are:
+
+1. [Thaumaturgic Weaponry](https://mods.factorio.com/mods/DaMachinator/Thaumaturgic-Weaponry) by DaMachinator
 
 ***
 
@@ -27,7 +45,7 @@ TM Discussions Board, thanks.**
 
 1. Introduction Section:
 1. 1. [Introduction](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#introduction)
-1. 2. [Installation/Uninstalling the Mod & AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#setup-addons) - Under Construction -
+1. 2. [Installation/Uninstalling the Mod & AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#installationuninstalling-the-mod)
 1. 3. [Known AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#addons) - Under Construction -
 
 1. Pre-Information
