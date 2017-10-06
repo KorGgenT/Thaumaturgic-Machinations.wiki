@@ -18,7 +18,7 @@ TM Discussions Board, thanks.**
 # **Content of this wiki**
 
 1. Introduction Section:
-1. 1. [Introduction](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki)
+1. 1. [Introduction](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki#introduction)
 1. 2. [Installation/Uninstalling the Mod & AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Setup-and-kown-addons#installationuninstalling-the-mod)
 1. 3. [Known AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Setup-and-kown-addons#known-addons)
 
