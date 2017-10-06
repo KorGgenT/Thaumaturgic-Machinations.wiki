@@ -18,13 +18,13 @@ TM Discussions Board, thanks.**
 # **Content of this wiki**
 
 1. Introduction Section:
-1. 1. [Introduction](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#introduction)
-1. 2. [Installation/Uninstalling the Mod & AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#installationuninstalling-the-mod)
-1. 3. [Known AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#known-addons)
+1. 1. [Introduction](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki)
+1. 2. [Installation/Uninstalling the Mod & AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Setup-and-kown-addons#installationuninstalling-the-mod)
+1. 3. [Known AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Setup-and-kown-addons#known-addons)
 
 2. Pre-Information
-2. 1. [The Research Tree](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
-2. 2. [Aspects & Research Notes](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+2. 1. [The Research Tree](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Pre-Informations) - Under Construction -
+2. 2. [Aspects & Research Notes](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Pre-Informations) - Under Construction -
 
 3. [Getting Started](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
 3. 1. [Writing Desk](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
