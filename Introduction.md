@@ -48,14 +48,14 @@ Currently known AddOns for TM are:
 1. 2. [Installation/Uninstalling the Mod & AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#installationuninstalling-the-mod)
 1. 3. [Known AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#addons) - Under Construction -
 
-1. Pre-Information
-1. 1. [The Research Tree](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
-1. 2. [Aspects & Research Notes](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+2. Pre-Information
+2. 1. [The Research Tree](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+2. 2. [Aspects & Research Notes](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
 
-1. [Getting Started](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
-1. 1. [Writing Desk](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
-1. 2. [Furnaces](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
-1. 3. [Crucible](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
-1. 4. [Aspect Machine](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+3. [Getting Started](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+3. 1. [Writing Desk](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+3. 2. [Furnaces](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+3. 3. [Crucible](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+3. 4. [Aspect Machine](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
 
-1. [Combining and seperating Aspects](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+4. [Combining and seperating Aspects](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
