@@ -15,6 +15,27 @@ TM Discussions Board, thanks.**
 
 ***
 
+# **Content of this wiki**
+
+1. Introduction Section:
+1. 1. [Introduction](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#introduction)
+1. 2. [Installation/Uninstalling the Mod & AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#installationuninstalling-the-mod)
+1. 3. [Known AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#known-addons)
+
+2. Pre-Information
+2. 1. [The Research Tree](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+2. 2. [Aspects & Research Notes](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+
+3. [Getting Started](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+3. 1. [Writing Desk](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+3. 2. [Furnaces](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+3. 3. [Crucible](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+3. 4. [Aspect Machine](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+
+4. [Combining and seperating Aspects](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
+
+***
+
 # **Installation/Uninstalling the Mod**
 
 To install the mod you have to goto [Thaumaturgic-Machinations](https://mods.factorio.com/mods/KorGgenT/Thaumaturgic-Machinations) or you use your client: Mods -> Install Mods -> Search for "Thaumaturgic Machinations"
@@ -47,22 +68,3 @@ Currently known AddOns for TM are:
 2. [Thaumaturgic Weaponry](https://mods.factorio.com/mods/DaMachinator/Thaumaturgic-Weaponry) - **_by DaMachinator_**
 
 ***
-
-# **Content of this wiki**
-
-1. Introduction Section:
-1. 1. [Introduction](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#introduction)
-1. 2. [Installation/Uninstalling the Mod & AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#installationuninstalling-the-mod)
-1. 3. [Known AddOns](https://github.com/KorGgenT/Thaumaturgic-Machinations/wiki/Introduction#addons) - Under Construction -
-
-2. Pre-Information
-2. 1. [The Research Tree](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
-2. 2. [Aspects & Research Notes](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
-
-3. [Getting Started](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
-3. 1. [Writing Desk](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
-3. 2. [Furnaces](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
-3. 3. [Crucible](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
-3. 4. [Aspect Machine](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
-
-4. [Combining and seperating Aspects](KorGgenT/Thaumaturgic-Machinations/) - Under Construction -
