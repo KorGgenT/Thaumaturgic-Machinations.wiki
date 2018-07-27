@@ -10,10 +10,6 @@ Images:
 
 ![](https://puu.sh/xRFv2.png)
 
-If you have many other mods installed you should also install the compatibality addon for TM like shown in the image below:
-
-![](https://puu.sh/xRFy5.png)
-
 To uninstall the mod simple select it in the mod screen and hit delete, you can also hit toggle if you want to reuse it later:
 
 ![](https://puu.sh/xRGau.png)
@@ -26,7 +22,6 @@ To uninstall the mod simple select it in the mod screen and hit delete, you can 
 
 Currently known AddOns for TM are:
 
-1. [TM addon for compatibality](https://mods.factorio.com/mods/KorGgenT/TM-addon-omni) - **_by KorGgenT_**
-2. [Thaumaturgic Weaponry](https://mods.factorio.com/mods/DaMachinator/Thaumaturgic-Weaponry) - **_by DaMachinator_**
+1. [Thaumaturgic Weaponry](https://mods.factorio.com/mods/DaMachinator/Thaumaturgic-Weaponry) - **_by DaMachinator_**
 
 ***
